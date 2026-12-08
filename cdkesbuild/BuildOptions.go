@@ -70,6 +70,8 @@ type BuildOptions struct {
 	LogLimit *float64 `field:"optional" json:"logLimit" yaml:"logLimit"`
 	// Documentation: https://esbuild.github.io/api/#log-override.
 	LogOverride *map[string]*string `field:"optional" json:"logOverride" yaml:"logOverride"`
+	// Documentation: https://esbuild.github.io/api/#log-style.
+	LogStyle *string `field:"optional" json:"logStyle" yaml:"logStyle"`
 	// Documentation: https://esbuild.github.io/api/#main-fields.
 	MainFields *[]*string `field:"optional" json:"mainFields" yaml:"mainFields"`
 	// Documentation: https://esbuild.github.io/api/#mangle-props.
